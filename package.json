@@ -1,0 +1,27 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "Find the aisle number for products faster",
+  "main": "index.js",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm run dev",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rickyoliva/bunnings-aisle-locator.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/rickyoliva/bunnings-aisle-locator/issues"
+  },
+  "homepage": "https://github.com/rickyoliva/bunnings-aisle-locator#readme",
+  "devDependencies": {
+    "concurrently": "^10.0.3"
+  }
+}
